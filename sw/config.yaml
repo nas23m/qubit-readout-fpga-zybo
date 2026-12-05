@@ -1,0 +1,7 @@
+# Parameters used by the notebooks (backend: sim | pynq | mmap)
+backend: sim
+bitstream: sw/overlay/qubit.bit
+pulse: {length: 64, sigma: 10}
+twin: {t1_shift: 10, noise_shift: 0, ro_amp: 4096, gain: 10240}   # T1 = 2**t1_shift clock cycles (10 ns each)
+readout: {win_len: 400, relax_cycles: 6000}
+calibrated: {pi_amp: null, rot_cos: 0, rot_sin: 32767, thr: 0}      # filled in by 03_readout_fidelity

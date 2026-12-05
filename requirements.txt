@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+pyyaml
+pytest
+cocotb==1.9.2
+jupyter

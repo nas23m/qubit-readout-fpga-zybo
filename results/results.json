@@ -1,0 +1,21 @@
+{
+  "pi_amp": 8260,
+  "F0": 0.995,
+  "F1": 0.975,
+  "fidelity": 0.985,
+  "T1_cycles": 4194.579978175568,
+  "T1_us": 41.945799781755674,
+  "T1_expected_us": 40.96,
+  "p1_before_reset": 0.51,
+  "p1_after_reset": 0.0075,
+  "clock_MHz": 100,
+  "carrier_MHz": 10,
+  "pulse_ns": 640,
+  "readout_window_ns": 4000,
+  "shots": {
+    "rabi": 60,
+    "t1": 60,
+    "readout": 400,
+    "reset": 400
+  }
+}

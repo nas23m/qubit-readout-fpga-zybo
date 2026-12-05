@@ -1,0 +1,17 @@
+rtl/qubit_pkg.vhd
+rtl/lfsr.vhd
+rtl/nco_dds.vhd
+rtl/envelope_mem.vhd
+rtl/pulse_gen.vhd
+rtl/instr_mem.vhd
+rtl/timing_ctrl.vhd
+rtl/feedback_ctrl.vhd
+rtl/sequencer.vhd
+rtl/demod.vhd
+rtl/fir_decimator.vhd
+rtl/iq_integrator.vhd
+rtl/discriminator.vhd
+rtl/fifo_result.vhd
+rtl/qubit_sim.vhd
+rtl/axi_regs.vhd
+rtl/top.vhd
